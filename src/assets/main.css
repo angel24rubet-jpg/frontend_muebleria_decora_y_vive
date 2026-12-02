@@ -1,0 +1,46 @@
+/* Configuracion general de la pagina */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: block;
+  font-weight: normal;
+  overflow-x: hidden;
+}
+
+/* Aplicacion a pantalla completa */
+#app {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: block;
+}
+
+/* Enlaces */
+a {
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Imagenes responsivas */
+img {
+  max-width: 100%;
+}
+
+/* Contenedores principales */
+.container-fluid {
+  width: 100%;
+  max-width: 100%;
+}
